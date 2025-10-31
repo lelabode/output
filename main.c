@@ -1,22 +1,34 @@
 # include <stdio.h>
 # include <string.h>
 int main(){
-// shopping cart program
-char item[50]= "";
-float price = 0.0f;
-int quantity = 0;
-char currency = '$';
-float total = 0.0f;
-printf("What item would you like to buy ? ;");
-fgets(item,sizeof(item) , stdin);
-item[strlen(item)-1]='\0';
-printf("What is the price for each item ? :");
-scanf("%f" , & price);
-printf("How many items would you like to buy ? :");
-scanf("%d", &quantity);
-total = price * quantity;
-printf("\n You have bought %d %s/s\n", quantity,item);
-printf("The total is : %c%.2f", currency , total);
+//Mad libs game
+char noun[50] = "";
+char verb[50] = "";
+char adjective1[50] = "";
+char adjective2[50] = "";
+char adjective3[50] = "";
+printf("Enter an adjective :");
+fgets(adjective1, sizeof(adjective1),stdin);
+adjective1[strlen(adjective1)-1] = '\0';
+printf("Enter a noun(animal of person) :");
+fgets(noun, sizeof(noun),stdin);
+noun[strlen(noun)-1] = '\0';
+printf("Enter an adjective :");
+fgets(adjective2, sizeof(adjective2), stdin);
+adjective2[strlen(adjective2) -1] = '\0';
+printf("Enter a verb(ending w/ -ing) :");
+fgets(verb, sizeof(verb) , stdin);
+verb[strlen(verb) -1] = '\0';
+printf("Enter an adjective :");
+fgets(adjective3, sizeof(adjective3) , stdin);
+adjective3[strlen(adjective3) -1] ='\0';
+printf("\n Today i went to a %s kindergarten!",adjective1);
+printf("\nThere I saw my %s \n", noun);
+printf("Seeing her made me %s !\n", adjective2);
+printf("We're %s and %s \n",verb,adjective3);
+printf("What a beautiful day!");
+
+
 
 
 
